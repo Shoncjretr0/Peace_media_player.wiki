@@ -1,2 +1,1 @@
 Welcome to peace media player,this is an add free media player from which you can play videos and music in your device and it also has a simple user interface and can be easily operated
-![main activity of the application where you can see the folders containing videos](https://drive.google.com/file/d/17kqBbc55RK_aepROuuLMOwjyqOfjOOW-/view?usp=sharing)
